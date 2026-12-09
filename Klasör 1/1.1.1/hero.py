@@ -11,3 +11,6 @@ def adventure():
     gold = random.randint(5,30)
     enemy = random.choice(["slime", "goblin", "bat"])
     return gold, enemy
+
+def level_for(gold):
+    return 1 + gold  // 50

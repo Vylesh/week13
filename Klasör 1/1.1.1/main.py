@@ -12,6 +12,7 @@ except FileNotFoundError:
 
 gold , enemy = hr.adventure()
 player['gold'] += gold
+player['level'] = hr.level_for(player['gold'])
 player['last_played'] = dt.now().strftime('%Y-%m-%d %H:%M')
 print(f"You beat a {enemy} and earned {gold} gold.")
 
