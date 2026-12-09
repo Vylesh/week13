@@ -122,3 +122,5 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+Klasör 1/1.1.1/hero_save.json
